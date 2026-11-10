@@ -1,73 +1,67 @@
-# Welcome to your Lovable project
+# Main RXVA Website
 
-## Project info
+> Build a professional, modern website for an Infinite Flight virtual airline (VA). The site should be inspired by https://www.if-airfranceklmva.com/, but not a copy.
+Brand everything as Riyadh Virtual Airline with the word airline as optional at places ,with a colour hex code of "4BOO6E"
+Key requirements:
 
-**URL**: https://lovable.dev/projects/e9b8d93a-295d-4ba2-9c19-ab9cccc4a0b3
+Landing Page: Clean hero section with airline branding, slogan, and call-to-action (e.g., “Join Our Virtual Airline” with a join button).
 
-## How can I edit this code?
+Navigation Bar: Links to Home, About Us, Operations, Routes, Fleet, Careers, and Contact.
 
-There are several ways of editing your application.
+About Us Page: Explain what a virtual airline is, the airline’s history, mission, and IFVARB approval status.
 
-**Use Lovable**
+Fleet Page: Display a grid of aircraft cards (image, name, seating config, usage in routes).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/e9b8d93a-295d-4ba2-9c19-ab9cccc4a0b3) and start prompting.
+Routes/Operations Page: Show a world map with major hubs and destinations. Include searchable/sortable routes (departure, arrival, flight time).
 
-Changes made via Lovable will be committed automatically to this repo.
+Pilot Center (Members Area): A login/signup system for pilots. After login, members can access:
 
-**Use your preferred IDE**
+Flight logging/PIREPs
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Pilot roster
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Ranking system (hours-based)
 
-Follow these steps:
+Flight schedules
+
+
+Careers/Join Page: Application form for new pilots.
+
+Contact Page: Contact form + links to social media (Discord, Instagram, etc.).
+
+Design Style: Modern, responsive, mobile-friendly. Use airline-style colors (blue/white/gray or airline livery-inspired).
+
+Extras (optional if possible): Live flight tracker (simulate with Infinite Flight API if available), news/announcements blog, and Discord integration for community.
+
+
+Tech stack suggestion:
+
+Frontend: React with TailwindCSS
+
+Backend: Node.js or Firebase for authentication, PIREPs, and roster
+
+Database: Firebase or MongoDB
+
+
+Make it production-ready, with smooth animations, clean typography, and a professional airline feel.
+
+This project was built with [Lovable](https://lovable.dev).
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c7404c7b-b104-4506-b149-55022087201f).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/e9b8d93a-295d-4ba2-9c19-ab9cccc4a0b3) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
