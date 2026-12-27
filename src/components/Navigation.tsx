@@ -24,30 +24,26 @@ const Navigation = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav className="glass-nav sticky top-0 z-50" aria-label="Main navigation">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
             <img 
               src={riyadhAirLogo} 
               alt="Riyadh Air Logo" 
-              className="h-12 w-auto rounded-lg transition-all duration-300 group-hover:scale-105"
+              className="h-12 w-auto rounded-lg transition-transform duration-300 group-hover:scale-[1.02]"
             />
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden md:flex items-center gap-3 lg:gap-4 xl:gap-6">
             {navItems.map((item) => (
               item.isButton ? (
                 <Link
                   key={item.name}
                   to={item.path}
-                  className="px-4 py-2 text-sm font-semibold text-foreground rounded-md transition-all duration-200 hover:scale-105"
-                  style={{
-                    background: '#ffb3ab',
-                    boxShadow: '0 2px 8px rgba(255, 179, 171, 0.3)',
-                  }}
+                  className="nav-join-link px-4 py-2 text-sm font-semibold rounded-md"
                 >
                   {item.name}
                 </Link>
@@ -56,10 +52,10 @@ const Navigation = () => {
                   key={item.name}
                   to={item.path}
                   className={cn(
-                    "text-sm font-medium transition-colors duration-200 hover:text-primary",
+                    "glass-nav-link text-sm font-medium",
                     isActive(item.path)
-                      ? "text-primary border-b-2 border-primary pb-1"
-                      : "text-muted-foreground"
+                      ? "is-active"
+                      : ""
                   )}
                 >
                   {item.name}
@@ -74,6 +70,9 @@ const Navigation = () => {
             <Button
               variant="ghost"
               size="icon"
+              aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={isOpen}
+              aria-controls="mobile-navigation"
               onClick={() => setIsOpen(!isOpen)}
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -83,7 +82,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden py-4 animate-fade-in">
+          <div id="mobile-navigation" className="md:hidden py-4 animate-fade-in">
             <div className="flex flex-col space-y-4">
               {navItems.map((item) => (
                 item.isButton ? (
@@ -91,10 +90,7 @@ const Navigation = () => {
                     key={item.name}
                     to={item.path}
                     onClick={() => setIsOpen(false)}
-                    className="text-base font-semibold text-foreground px-4 py-2 rounded-md text-center"
-                    style={{
-                      background: '#ffb3ab',
-                    }}
+                    className="nav-join-link block px-4 py-2 rounded-md text-center"
                   >
                     {item.name}
                   </Link>
@@ -104,10 +100,10 @@ const Navigation = () => {
                     to={item.path}
                     onClick={() => setIsOpen(false)}
                     className={cn(
-                      "text-base font-medium transition-colors duration-200 hover:text-primary px-4 py-2 rounded-md",
+                      "glass-nav-link mobile-nav-link text-base font-medium px-4 py-2 rounded-md",
                       isActive(item.path)
-                        ? "text-primary bg-primary-light"
-                        : "text-muted-foreground hover:bg-muted"
+                        ? "is-active"
+                        : ""
                     )}
                   >
                     {item.name}

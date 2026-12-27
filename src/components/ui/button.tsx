@@ -5,7 +5,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-[transform,box-shadow,background-color,color] duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
@@ -16,11 +16,11 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         // Aviation-specific variants
-        hero: "bg-gradient-primary text-primary-foreground shadow-glow hover:shadow-elegant transform hover:scale-105 transition-all duration-300 font-semibold",
-        pilot: "bg-aviation-blue text-white hover:bg-aviation-blue/90 shadow-card",
-        premium: "bg-gradient-hero text-white hover:opacity-90 shadow-elegant font-medium",
-        join: "bg-primary text-primary-foreground hover:bg-primary-glow shadow-glow hover:shadow-elegant transform hover:scale-105 transition-all duration-300 animate-glow-pulse",
-        cta: "bg-white/10 backdrop-blur-sm border border-white/20 text-white hover:bg-white/20 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 font-semibold",
+        hero: "bg-gradient-primary text-primary-foreground shadow-card hover:shadow-elegant font-semibold",
+        pilot: "bg-aviation-blue text-primary-foreground hover:bg-aviation-blue/90 shadow-card",
+        premium: "bg-gradient-hero text-primary-foreground hover:opacity-90 shadow-elegant font-medium",
+        join: "bg-primary text-primary-foreground hover:bg-primary-glow shadow-card hover:shadow-elegant",
+        cta: "glass-hero-button font-semibold",
       },
       size: {
         default: "h-10 px-4 py-2",

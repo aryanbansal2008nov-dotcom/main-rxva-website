@@ -3,6 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import boeing787Image from "@/assets/boeing-787-new.png";
 import airbusA321Image from "@/assets/a321neo-wip.png";
+import AnimatedStat from "@/components/AnimatedStat";
 const Fleet = () => {
   const aircraft = [{
     id: 1,
@@ -57,7 +58,7 @@ const Fleet = () => {
                   <div className="mx-auto w-16 h-16 bg-gradient-primary rounded-full flex items-center justify-center mb-4">
                     <stat.icon className="h-8 w-8 text-primary-foreground" />
                   </div>
-                  <div className="text-3xl font-bold text-primary mb-2">{stat.value}</div>
+                  <div className="text-3xl font-bold text-primary mb-2"><AnimatedStat value={stat.value} /></div>
                   <div className="text-muted-foreground">
                     {stat.label}
                     {stat.label === "Total Aircraft" && <div className="text-sm">(Orders + In service)</div>}
