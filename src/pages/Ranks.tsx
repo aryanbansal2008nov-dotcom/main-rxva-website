@@ -15,31 +15,31 @@ const Ranks = () => {
     {
       title: "Cadet Pilot",
       hours: "0-20 hours",
-      benefits: ["Unlocks Boeing 787-9", "Can fly flights within 2.5 hours", "Events Unlocked"],
+      benefits: ["Unlocks Boeing 787-9", "Can fly flights within 4 hours", "Unlocks ROTW below 4 hours", "Events Unlocked"],
       image: rank1
     },
     {
       title: "Junior First Officer",
       hours: "20-50 hours",
-      benefits: ["Unlocks Codeshares", "Can fly flights Within 4 hours", "Unlocks ROTW below 4 hours"],
+      benefits: ["Unlocks Air China, Air Europa and China Eastern Airlines codeshares", "Can fly flights within 6 hours", "Unlocks all ROTW"],
       image: rank2
     },
     {
       title: "First Officer",
-      hours: "50-100 hours", 
-      benefits: ["Unlocks flights within 7 hours", "Can fly all narrow body codeshares", "Can fly all narrow body ROTW"],
+      hours: "50-125 hours",
+      benefits: ["Unlocks flights within 9 hours", "Unlocks Egyptair, Turkish Airlines and Virgin Atlantic codeshares"],
       image: rank3
     },
     {
       title: "Senior First Officer",
-      hours: "100-175 hours",
-      benefits: ["Unlocks Boeing 787-9 flights within 9 hours", "Can fly non A380, B747 codeshares, ROTW under 9 hours", "Unlocks cargo codeshares"],
+      hours: "125-225 hours",
+      benefits: ["Unlocks all flights within 12 hours", "Unlocks Saudia, ANA and Air India codeshares", "Unlocks A380 codeshare routes", "Unlocks cargo codeshares"],
       image: rank4
     },
     {
       title: "Captain",
-      hours: "175-400 hours",
-      benefits: ["Unlocks Career Modes", "Unlocks all flights with no hour restrictions", "Can fly all aircrafts across fleets"],
+      hours: "225-400 hours",
+      benefits: ["Unlocks Delta, Air France-KLM and Singapore Airlines codeshares", "Unlocks all flights with no hour restrictions", "Can fly all aircrafts across fleets"],
       image: rank5
     },
     {
