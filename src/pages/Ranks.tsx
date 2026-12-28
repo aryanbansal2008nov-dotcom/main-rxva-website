@@ -107,7 +107,7 @@ const Ranks = () => {
             {ranks.map((rank, index) => (
               <Card 
                 key={rank.title}
-                className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up overflow-hidden"
+                className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up overflow-hidden flex flex-col"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 {rank.image && (
@@ -123,7 +123,7 @@ const Ranks = () => {
                   <CardTitle className="text-primary text-lg">{rank.title}</CardTitle>
                   <p className="text-muted-foreground text-sm">{rank.hours}</p>
                 </CardHeader>
-                <CardContent>
+                <CardContent className={rank.hasRoyaltyButton ? "mt-auto" : undefined}>
                   <div className="space-y-2">
                     {rank.benefits.map((benefit, idx) => (
                       <div key={idx} className="flex items-center space-x-2">
