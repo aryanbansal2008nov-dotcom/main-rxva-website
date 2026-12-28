@@ -34,7 +34,7 @@ const BenefitText = ({ text }: { text: string }) => (
   <>
     {text.split(airlinePattern).map((part, i) =>
       airlineColours[part] ? (
-        <span key={i} className="font-bold" style={{ color: airlineColours[part] }}>
+        <span key={i} className="font-bold text-[1.08em]" style={{ color: airlineColours[part], WebkitTextStroke: "0.6px currentColor" }}>
           {part}
         </span>
       ) : (
