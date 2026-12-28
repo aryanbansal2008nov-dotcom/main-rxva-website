@@ -7,6 +7,7 @@ import rank2 from "@/assets/rank-card-junior-first-officer.png.asset.json";
 import rank3 from "@/assets/rank-card-first-officer.png.asset.json";
 import rank4 from "@/assets/rank-card-senior-first-officer.png.asset.json";
 import rank5 from "@/assets/rank-card-captain.png.asset.json";
+import rank6 from "@/assets/sfeer-elite-falcon.png.asset.json";
 
 // Brand colours of our codeshare partners, used when their names appear in text.
 const airlineColours: Record<string, string> = {
@@ -82,6 +83,7 @@ const Ranks = () => {
       title: "Sfeer Elite Falcon",
       hours: "400+ hours",
       benefits: ["Unlocks Sfeer Royalty"],
+      image: rank6.url,
       hasRoyaltyButton: true
     }
   ];
@@ -123,7 +125,7 @@ const Ranks = () => {
                   <CardTitle className="text-primary text-lg">{rank.title}</CardTitle>
                   <p className="text-muted-foreground text-sm">{rank.hours}</p>
                 </CardHeader>
-                <CardContent className={rank.hasRoyaltyButton ? "mt-auto" : undefined}>
+                <CardContent className={rank.hasRoyaltyButton ? "mt-auto pb-10" : undefined}>
                   <div className="space-y-2">
                     {rank.benefits.map((benefit, idx) => (
                       <div key={idx} className="flex items-center space-x-2">
