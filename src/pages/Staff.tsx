@@ -7,6 +7,7 @@ import alabnanhsirkCard from "@/assets/staff-alabnanhsirk.png.asset.json";
 import streetBullerCard from "@/assets/staff-streetbuller.png.asset.json";
 import devalCard from "@/assets/staff-deval.png.asset.json";
 import albertCard from "@/assets/staff-albert.png.asset.json";
+import gummyChewyCard from "@/assets/staff-gummychewy.png.asset.json";
 
 const ifcLink = (username: string) => `https://community.infiniteflight.com/u/${username}/summary`;
 
@@ -59,6 +60,13 @@ const staff = [
     role: "Recruiter",
     description: "Welcomes new applicants and guides them through joining the VA.",
     image: albertCard.url,
+  },
+  {
+    name: "GummyChewy",
+    ifc: "GummyChewy",
+    role: "Social Media Manager",
+    description: "Runs our social media channels and keeps the community up to date with the VA's latest news.",
+    image: gummyChewyCard.url,
   },
 ];
 
