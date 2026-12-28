@@ -21,8 +21,8 @@ const Contact = () => {
       icon: Mail,
       title: "Email",
       description: "Send us a direct message",
-      value: "riyadhvirtual@gmail.com",
-      link: "mailto:riyadhvirtual@gmail.com"
+      value: "riyadhvirtual1@gmail.com",
+      link: "mailto:riyadhvirtual1@gmail.com"
     },
     {
       icon: ExternalLink,
@@ -35,8 +35,8 @@ const Contact = () => {
       icon: Plane,
       title: "IFC",
       description: "Official IF Announcements",
-      value: "@Riyadh_Air_Virtual",
-      link: "https://community.infiniteflight.com/u/riyadh_air_virtual/summary"
+      value: "@RiyadhAirVirtual",
+      link: "https://community.infiniteflight.com/u/riyadhairvirtual/summary"
     }
   ];
 

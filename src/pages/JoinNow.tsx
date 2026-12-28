@@ -16,10 +16,12 @@ const JoinNow = () => {
   }, {
     text: "You must be at least 13 years old or above.",
     id: 5
-  }, {
-    text: "You must not be on the IFVARB Blacklist or Watchlist.",
-    id: 6
   }];
+  const steps = [
+    "Click on the link below.",
+    "Fill the information and click submit.",
+    "Wait for a staff to get you onboard."
+  ];
   return <div className="min-h-screen">
       {/* Hero Section */}
       <section className="py-20 bg-gradient-primary text-primary-foreground">
@@ -54,28 +56,17 @@ const JoinNow = () => {
             animationDelay: "0.2s"
           }}>
               <h2 className="text-4xl font-bold text-foreground mb-6">
-                Respect Entry Program
+                How to Join
               </h2>
-              <p className="text-lg text-muted-foreground mb-6">
-                Some pilots don't have to give an entrance test while joining as a form of respect to their current alliances, the pilots eligible for this program are:
-              </p>
-              <div className="space-y-4 mb-6">
-                <div className="flex items-start space-x-3">
-                  <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
-                  <span className="text-foreground">Present IFATC members</span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
-                  <span className="text-foreground">Members of Partner VAs that conduct a practical exam</span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
-                  <span className="text-foreground">Staff Members of Codeshare VAs</span>
-                </div>
-              </div>
-              <p className="text-lg text-muted-foreground">
-                On top of that the pilot must be in good standing, Those who do not fall into this category will have to pass a short written and a short practical flight to gain access to Riyadh Air Virtual
-              </p>
+              <p className="text-lg text-muted-foreground mb-6">Getting onboard takes three simple steps</p>
+              <ol className="space-y-4">
+                {steps.map((step, index) => <li key={step} className="flex items-start space-x-3">
+                    <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-gradient-primary text-sm font-bold text-primary-foreground">
+                      {index + 1}
+                    </span>
+                    <span className="text-foreground pt-1"><strong>Step {index + 1}:</strong> {step}</span>
+                  </li>)}
+              </ol>
             </div>
           </div>
         </div>
@@ -89,10 +80,10 @@ const JoinNow = () => {
           </div>
           
           <div className="animate-slide-up items-start justify-center flex flex-row pr-[10px] pl-[10px] border-0">
-          <a href="https://forms.gle/yWdWXDaEm5qRW8Hx9" target="_blank" rel="noopener noreferrer" style={{
+          <a href="https://discord.gg/EpzPQcM2Zk" target="_blank" rel="noopener noreferrer" style={{
             background: '#ffb3ab',
             boxShadow: '0 8px 20px rgba(255, 179, 171, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 -1px 0 rgba(0, 0, 0, 0.1)'
-          }} className="px-12 py-6 font-semibold rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 text-gray-950 text-3xl">Entrance Form</a>
+          }} className="px-12 py-6 font-semibold rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 text-gray-950 text-2xl sm:text-3xl text-center">Discord Server Invite Link</a>
           </div>
         </div>
       </section>

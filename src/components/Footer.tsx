@@ -74,7 +74,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-muted-foreground text-sm">
                 <Mail className="h-4 w-4" />
-                <span>riyadhvirtual@gmail.com</span>
+                <span>riyadhvirtual1@gmail.com</span>
               </li>
               <li className="flex items-center gap-2 text-muted-foreground text-sm">
                 <Instagram className="h-4 w-4" />
@@ -82,7 +82,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2 text-muted-foreground text-sm">
                 <Plane className="h-4 w-4" />
-                <span>@Riyadh_Air_Virtual</span>
+                <span>@RiyadhAirVirtual</span>
               </li>
             </ul>
           </div>

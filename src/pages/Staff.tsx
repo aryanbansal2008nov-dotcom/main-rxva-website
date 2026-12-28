@@ -1,10 +1,66 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import aryanProfile from "@/assets/aryan-profile-new.png";
-import nekozukiProfile from "@/assets/nekozuki-profile.png";
-import devalProfile from "@/assets/deval-profile.png";
-import lovermaxProfile from "@/assets/lovermax-profile.png";
-import averyProfile from "@/assets/avery-profile.png";
+import aryanCard from "@/assets/staff-aryan.png.asset.json";
+import nekozukiCard from "@/assets/staff-nekozuki.png.asset.json";
+import lovermaxCard from "@/assets/staff-lovermax.png.asset.json";
+import alabnanhsirkCard from "@/assets/staff-alabnanhsirk.png.asset.json";
+import streetBullerCard from "@/assets/staff-streetbuller.png.asset.json";
+import devalCard from "@/assets/staff-deval.png.asset.json";
+import albertCard from "@/assets/staff-albert.png.asset.json";
+
+const ifcLink = (username: string) => `https://community.infiniteflight.com/u/${username}/summary`;
+
+const staff = [
+  {
+    name: "Aryan Bansal",
+    ifc: "Aryan_Bansal1",
+    role: "Chief Executive Officer",
+    description: "Leads Riyadh Air Virtual, sets its direction and takes responsibility for how the VA runs.",
+    image: aryanCard.url,
+  },
+  {
+    name: "Nekozuki",
+    ifc: "Nekozuki_2853",
+    role: "Chief Operating Officer",
+    description: "Oversees the day-to-day running of the VA and keeps every operation on track.",
+    image: nekozukiCard.url,
+  },
+  {
+    name: "Lovermax",
+    ifc: "Lovermax",
+    role: "Chief of Human Resources",
+    description: "Looks after our pilots and staff, from their first day onboard to life in the community.",
+    image: lovermaxCard.url,
+  },
+  {
+    name: "alabnanhsirk",
+    ifc: "alabnanhsirk",
+    role: "Chief of Flight Operations",
+    description: "Manages our routes, schedules and flying standards so every flight feels realistic.",
+    image: alabnanhsirkCard.url,
+  },
+  {
+    name: "StreetBuller",
+    ifc: "StreetBuller",
+    role: "Chief Marketing Officer",
+    description: "Grows the VA's presence and shares our story with the Infinite Flight community.",
+    image: streetBullerCard.url,
+  },
+  {
+    name: "Deval Surana",
+    ifc: "Deval_Surana",
+    role: "Chief Executive Advisor",
+    description: "Advises the executive team on strategy and helps the VA expand.",
+    image: devalCard.url,
+  },
+  {
+    name: "Albert",
+    ifc: "Yuyuiuy",
+    role: "Recruiter",
+    description: "Welcomes new applicants and guides them through joining the VA.",
+    image: albertCard.url,
+  },
+];
 
 const Staff = () => {
   const milestones = [
@@ -40,110 +96,32 @@ const Staff = () => {
       <section className="py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up">
-              <CardContent className="p-6">
-                <div className="aspect-square bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                  <img
-                    src={aryanProfile}
-                    alt="Aryan Bansal"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-2">Aryan Bansal</h3>
-                <p className="text-muted-foreground mb-2"><strong>CEO & President</strong></p>
-                <p className="text-sm text-muted-foreground mb-4">Manages and Evolves the VA while taking the responsibility of its workings.</p>
-                <Button
-                  className="w-full"
-                  onClick={() => window.open('https://community.infiniteflight.com/u/aryan_bansal1/summary', '_blank')}
-                >
-                  IFC
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up" style={{ animationDelay: "0.1s" }}>
-              <CardContent className="p-6">
-                <div className="aspect-square bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                  <img
-                    src={nekozukiProfile}
-                    alt="Nekozuki"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-2">Nekozuki</h3>
-                <p className="text-muted-foreground mb-2"><strong>Chief Operating Officer</strong></p>
-                <p className="text-sm text-muted-foreground mb-4">Takes care of and manages every on ground as well as external operation of the VA</p>
-                <Button
-                  className="w-full"
-                  onClick={() => window.open('https://community.infiniteflight.com/u/nekozuki_2853/summary', '_blank')}
-                >
-                  IFC
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up" style={{ animationDelay: "0.2s" }}>
-              <CardContent className="p-6">
-                <div className="aspect-square bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                  <img
-                    src={devalProfile}
-                    alt="Deval Surana"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-2">Deval Surana</h3>
-                <p className="text-muted-foreground mb-2"><strong>Chief Executive Advisor</strong></p>
-                <p className="text-sm text-muted-foreground mb-4">Gives periodic advice to the VA thus helping the VA expand quickly</p>
-                <Button
-                  className="w-full"
-                  onClick={() => window.open('https://community.infiniteflight.com/u/deval_surana/summary', '_blank')}
-                >
-                  IFC
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up" style={{ animationDelay: "0.3s" }}>
-              <CardContent className="p-6">
-                <div className="aspect-square bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                  <img
-                    src={lovermaxProfile}
-                    alt="Lovermax"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-2">Lovermax</h3>
-                <p className="text-muted-foreground mb-2"><strong>Chief Recruiter</strong></p>
-                <p className="text-sm text-muted-foreground mb-4">Helps New recruits get onboard the VA and start our journey with us</p>
-                <Button
-                  className="w-full"
-                  onClick={() => window.open('https://community.infiniteflight.com/u/lovermax/summary', '_blank')}
-                >
-                  IFC
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up" style={{ animationDelay: "0.4s" }}>
-              <CardContent className="p-6">
-                <div className="aspect-square bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                  <img
-                    src={averyProfile}
-                    alt="Avery"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-2">Avery</h3>
-                <p className="text-muted-foreground mb-2"><strong>Route Manager</strong></p>
-                <p className="text-sm text-muted-foreground mb-4">Manages and regularly updates the routes given in our database</p>
-                <Button
-                  className="w-full"
-                  onClick={() => window.open('https://community.infiniteflight.com/u/avery/summary', '_blank')}
-                >
-                  IFC
-                </Button>
-              </CardContent>
-            </Card>
+            {staff.map((member, index) => (
+              <Card
+                key={member.ifc}
+                className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                <CardContent className="p-6">
+                  <div className="aspect-square bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                    <img
+                      src={member.image}
+                      alt={`${member.name}, ${member.role}`}
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground mb-2">{member.name}</h3>
+                  <p className="text-muted-foreground mb-2"><strong>{member.role}</strong></p>
+                  <p className="text-sm text-muted-foreground mb-4">{member.description}</p>
+                  <Button asChild className="w-full">
+                    <a href={ifcLink(member.ifc)} target="_blank" rel="noopener noreferrer">
+                      IFC
+                    </a>
+                  </Button>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>

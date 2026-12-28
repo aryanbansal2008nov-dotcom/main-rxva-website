@@ -1,27 +1,27 @@
 import { Plane, Users, MapPin } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import boeing787Image from "@/assets/boeing-787-new.png";
+import boeing787Asset from "@/assets/boeing-787-riyadh-air.jpg.asset.json";
 import airbusA321Image from "@/assets/a321neo-wip.png";
 import AnimatedStat from "@/components/AnimatedStat";
 const Fleet = () => {
   const aircraft = [{
     id: 1,
     name: "Boeing 787-9 Dreamliner",
-    image: boeing787Image,
+    image: boeing787Asset.url,
     seating: "296 passengers",
     range: "14,140 km",
     routes: "Long Haul to Ultra Long Haul",
-    livery: "Generic",
+    livery: "Riyadh Air",
     status: "Active"
   }, {
     id: 2,
-    name: "Airbus A321neo (Under WIP)",
+    name: "Airbus A321neo",
     image: airbusA321Image,
     seating: "x passengers",
     range: "8,700 km",
     routes: "Short to Medium-haul",
-    livery: "Yet to be Determined",
+    livery: "Generic",
     status: "Active"
   }];
   const fleetStats = [{

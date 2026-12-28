@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
 import operationsHubImage from "@/assets/riyadh-hub-1.jpg";
 import operationsHubImage2 from "@/assets/riyadh-hub-2.jpg";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { flightRoutes } from "@/lib/routes";
 const Operations = () => {
   return (
     <div className="min-h-screen">
@@ -53,13 +55,21 @@ const Operations = () => {
           <div className="text-center mb-12 animate-fade-in">
             <h2 className="text-4xl font-bold text-foreground mb-8">Route Map</h2>
             <div className="flex justify-center">
-              <iframe 
-                src="https://www.google.com/maps/d/u/3/embed?mid=1CUyFdlJxuqlLM031h0kpaIWZdBHGMzY&ehbc=2E312F&noprof=1" 
-                width="640" 
-                height="480"
-                className="w-full max-w-4xl h-[480px] rounded-lg shadow-elegant border-0"
+              <iframe
+                src="https://rxva-routes.vercel.app"
+                title="Riyadh Air Virtual route map"
+                loading="lazy"
+                className="w-full max-w-5xl h-[600px] rounded-lg shadow-elegant border-0"
               />
             </div>
+            <a
+              href="https://rxva-routes.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-6 text-primary font-semibold underline underline-offset-4"
+            >
+              Open the route map in a new tab
+            </a>
           </div>
         </div>
       </section>
@@ -71,47 +81,37 @@ const Operations = () => {
             <h2 className="text-4xl font-bold text-foreground mb-4">Our Routes</h2>
           </div>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              { city: "London", icao: "EGLL", distance: "4950 km" },
-              { city: "Dubai", icao: "OMDB", distance: "875 km" },
-              { city: "Singapore", icao: "WSSS", distance: "6667 km" },
-              { city: "Beijing", icao: "ZBAA", distance: "6601 km" },
-              { city: "Shanghai", icao: "ZSPD", distance: "7220 km" },
-              { city: "Atlanta", icao: "KATL", distance: "11713 km" },
-              { city: "Los Angeles", icao: "KLAX", distance: "13290 km" },
-              { city: "New York", icao: "KJFK", distance: "10491 km" },
-              { city: "Cairo", icao: "HECA", distance: "1632 km" },
-              { city: "Istanbul", icao: "LTFM", distance: "2443 km" },
-              { city: "Manchester", icao: "EGCC", distance: "5135 km" },
-              { city: "Paris", icao: "LFPG", distance: "4663 km" },
-              { city: "Amsterdam", icao: "EHAM", distance: "4654 km" },
-              { city: "Doha", icao: "OTHH", distance: "485 km" },
-              { city: "Jeddah", icao: "OEJN", distance: "850 km" },
-              { city: "Abu Dhabi", icao: "OMAA", distance: "772 km" },
-              { city: "Dammam", icao: "OEDF", distance: "381 km" },
-              { city: "Medina", icao: "OEMA", distance: "720 km" },
-            ].map((route, index) => (
-              <Card 
-                key={route.icao}
-                className="shadow-card hover:shadow-elegant transition-all duration-300 animate-slide-up" 
-                style={{ animationDelay: `${index * 0.05}s` }}
-              >
-                <CardHeader>
-                  <CardTitle className="text-2xl text-primary">{route.city}</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-3">
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted-foreground font-semibold">Airport ICAO:</span>
-                    <span className="text-foreground font-bold">{route.icao}</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted-foreground font-semibold">Distance:</span>
-                    <span className="text-foreground font-bold">{route.distance}</span>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+          <div className="rounded-lg border bg-card shadow-card animate-slide-up">
+            <Table className="min-w-[1100px]">
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Route Number</TableHead>
+                  <TableHead>Additional Flight(s) / Frequency</TableHead>
+                  <TableHead>Departure ICAO</TableHead>
+                  <TableHead>Arrival ICAO</TableHead>
+                  <TableHead>Departure Airport</TableHead>
+                  <TableHead>Arrival Airport</TableHead>
+                  <TableHead>Flight Time</TableHead>
+                  <TableHead>Aircraft</TableHead>
+                  <TableHead>Airline</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {flightRoutes.map((route, index) => (
+                  <TableRow key={`${route.routeNumber}-${route.departureIcao}-${route.arrivalIcao}-${index}`}>
+                    <TableCell className="font-bold text-primary whitespace-nowrap">{route.routeNumber}</TableCell>
+                    <TableCell className="text-muted-foreground">{route.notes || "—"}</TableCell>
+                    <TableCell className="font-semibold">{route.departureIcao}</TableCell>
+                    <TableCell className="font-semibold">{route.arrivalIcao}</TableCell>
+                    <TableCell>{route.departureAirport}</TableCell>
+                    <TableCell>{route.arrivalAirport}</TableCell>
+                    <TableCell className="whitespace-nowrap">{route.flightTime || "TBD"}</TableCell>
+                    <TableCell className="whitespace-nowrap">{route.aircraft}</TableCell>
+                    <TableCell className="whitespace-nowrap">{route.airline}</TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
           </div>
         </div>
       </section>

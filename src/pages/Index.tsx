@@ -1,4 +1,4 @@
-import { ArrowRight, Plane, Globe, Award, Users } from "lucide-react";
+import { ArrowRight, Plane, Globe, Award, Users, Radio } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -18,11 +18,15 @@ const Index = () => {
     icon: Globe,
     label: "Destinations",
     value: "19+"
+  }, {
+    icon: Radio,
+    label: "Live Organisation",
+    value: "Level 3"
   }];
   const features = [{
     icon: Award,
-    title: "IFVARB Certified",
-    description: "Riyadh Air Virtual was found to uphold the standards laid down by IFVARB"
+    title: "Former IFVARB Certified",
+    description: "Riyadh Air Virtual was formerly a member of IFVARB but is now independent!"
   }, {
     icon: Globe,
     title: "Global Operations",
@@ -40,7 +44,7 @@ const Index = () => {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="text-center animate-fade-in">
             <Badge className="glass-badge mb-6">
-              IFVARB Certified
+              Former IFVARB Certified
             </Badge>
             <h1 className="text-5xl lg:text-7xl font-bold mb-6">
               Riyadh Air Virtual
@@ -77,7 +81,7 @@ const Index = () => {
               <h2 className="text-2xl font-bold text-foreground">Our Stats</h2>
             </div>
           </div>
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {stats.map((stat, index) => <div key={stat.label} className="text-center animate-slide-up" style={{
             animationDelay: `${index * 0.1}s`
           }}>
