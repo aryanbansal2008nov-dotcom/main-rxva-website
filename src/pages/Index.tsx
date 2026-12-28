@@ -57,7 +57,7 @@ const Index = () => {
                 </Button>
               </Link>
               <Link to="/fleet">
-                <Button variant="outline" size="xl" className="glass-hero-button">
+                <Button variant="glass" size="xl">
                   Explore Fleet
                 </Button>
               </Link>
